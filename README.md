@@ -1,3 +1,55 @@
+# 🌦️ Weatherly – Weather Dashboard
+
+🚀 **Live Demo:** https://weather-dashboard-1vyd.onrender.com
+
+## 📌 About the Project
+
+Weatherly is a responsive weather dashboard built using React, TypeScript, and Vite. It allows users to search for weather information by city and view current weather conditions and a 7-day forecast.
+
+## ✨ Features
+
+- Search weather by city name.
+- Display current temperature.
+- Show weather conditions.
+- Display humidity and wind speed.
+- 7-day weather forecast.
+- Responsive user interface.
+- Error handling for invalid cities.
+
+## 🛠️ Technologies Used
+
+- React
+- TypeScript
+- Vite
+- HTML
+- CSS
+- Open-Meteo API
+
+## 💻 Installation
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd weather-dashboard
+npm install
+```
+
+## ▶️ Run Locally
+
+```bash
+npm run dev
+```
+
+## 🏗️ Build
+
+```bash
+npm run build
+```
+
+## 🚀 Start Production Server
+
+```bash
+npm run start
+```
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
